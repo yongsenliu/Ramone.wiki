@@ -4,7 +4,7 @@
 **How to run libSocketCan(vcan) module:**
 
 
-~/projects/groupProject/Ramone/TestCluster/ICSim-master$ and run ./setup_vcan.sh
+~/Ramone/TestCluster/ICSim-master and run ./setup_vcan.sh
 
 **How to build Emulator module:**
 
