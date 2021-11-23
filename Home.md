@@ -15,3 +15,9 @@ g++ main.cpp src/emulator.cpp ../libSocketCan/src/socketcan.cpp -lpthread
 
 g++ main.cpp src/InputHandler.cpp ../libSocketCan/src/socketcan.cpp -Linclude -L../libSocketCan/include -lncurses && ./a.out
 
+
+
+
+# To be able to use the G-test please follow the instruction on this link:
+https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
+
