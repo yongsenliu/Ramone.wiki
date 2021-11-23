@@ -13,6 +13,7 @@ g++ main.cpp src/emulator.cpp ../libSocketCan/src/socketcan.cpp -lpthread
 
 **How to run InputHandler module:** 
 
+
 g++ main.cpp src/InputHandler.cpp ../libSocketCan/src/socketcan.cpp -Linclude -L../libSocketCan/include -lncurses && ./a.out
 
 
