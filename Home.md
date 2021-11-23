@@ -18,6 +18,6 @@ g++ main.cpp src/InputHandler.cpp ../libSocketCan/src/socketcan.cpp -Linclude -L
 
 
 
-# To be able to use the G-test please follow the instruction on this link:
+**To be able to use the G-test please follow the instruction on this link:**
 https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
 
