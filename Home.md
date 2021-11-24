@@ -22,3 +22,5 @@ g++ main.cpp src/InputHandler.cpp ../libSocketCan/src/socketcan.cpp -Linclude -L
 **To be able to use the G-test please follow the instruction on this link:**
 https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
 
+Just remember before generate .a files in lib dir go there, with "cd lib"  and then run the rest of the commands.
+
